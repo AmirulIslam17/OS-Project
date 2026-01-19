@@ -1,0 +1,28 @@
+{
+    "users": {
+        "hrid": {
+            "password": "$argon2id$v=19$m=65536,t=3,p=4$SuM9Zxm4g16hA2YJnUlSSw$elIfTTNox6EhoAHwiU/zn5v5A2C3mSjtIxUneGC4lIQ",
+            "role": "ADMIN",
+            "failed_attempts": 0,
+            "lockout_time": 0
+        },
+        "sattik": {
+            "password": "$argon2id$v=19$m=65536,t=3,p=4$Kg4Ql3zZAAn4ABujizXgAQ$zJbCEtwXa1abUAnuAwVq0Jw0I2mM6cPrUMFFacooSuw",
+            "role": "USER",
+            "failed_attempts": 0,
+            "lockout_time": 0
+        },
+        "rakib": {
+            "password": "$argon2id$v=19$m=65536,t=3,p=4$+Jz2hw+frbybXekV8u1rjQ$3GbhEkW+3S9A67a+hDoqqSNCAtWvRIOYGZ3PsKHd+D8",
+            "role": "USER",
+            "failed_attempts": 0,
+            "lockout_time": 0
+        },
+        "amirul": {
+            "password": "$argon2id$v=19$m=65536,t=3,p=4$RnHSb2pUtXNWP3uURtMjjA$/Ugmedo+PnOlpy0n3cVFWIZE7y4N1HAbIfJorMo3oHw",
+            "role": "USER",
+            "failed_attempts": 3,
+            "lockout_time": 1765132408.1293929
+        }
+    }
+}
